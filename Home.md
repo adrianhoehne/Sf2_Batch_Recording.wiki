@@ -8,8 +8,7 @@ This script do not extract anything from sf2 files. It is like an oldschool cass
 However. This script loads a sf2 file with fluidsynth, play it and record it with fluidsynth. Yes, it does much more but this is the core work of this script. Then it will be converted by SoX. A really powerful tool.
 After all, you will get a folder and in this your wav files and the needed description.txt. All is ready to use for Samplerbox. You only need to change the foldername to set the position in samplerbox.
 
-It doesnt need any graphical os, it should work well on bash, on mac and linux(not tested).ejknxMP"$ÜÄX≥¬™Å ~
-
+It doesnt need any graphical os, it should work well on bash, on mac and linux(not tested).
 What options do you have to create a set of soundsamples:
 You can:
 - choose between all sf2 files stored in your /Library/Audio/Sounds/Banks folder.
